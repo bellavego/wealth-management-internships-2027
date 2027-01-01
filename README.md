@@ -2,7 +2,7 @@
 
 Wealth management internships still open in the US, mainly for summer 2027, and first jobs for the class of 2027 at wealth firms, banks and brokerages.
 
-**22 jobs free to read.** Updated December 31, 2026, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/finance/wealth-management?utm_source=github&utm_medium=list&utm_campaign=wealth-management-internships-2027&utm_content=wealth-management-internships-2027.top-search).
+**22 jobs free to read.** Updated January 1, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/finance/wealth-management?utm_source=github&utm_medium=list&utm_campaign=wealth-management-internships-2027&utm_content=wealth-management-internships-2027.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=wealth-management-internships-2027&utm_content=wealth-management-internships-2027.top-account).** Free account with Google, no card. You need it to apply, and it shows the 4 newest roles here now ([titles](#new-in-the-last-3-days-4)).
 
