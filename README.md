@@ -18,15 +18,9 @@ Jump to: [Summer 2027 internships (11)](#summer-2027-internships-11) · [Interns
 
 **Closest lists:** [Wealth Management Jobs](https://github.com/bellavego/wealth-management-jobs) · [Summer 2027 Asset Management and Equity Research Internships](https://github.com/bellavego/summer-2027-asset-management-internships) · [Summer 2027 Finance Internships and Law Internships](https://github.com/bellavego/summer-2027-internships-finance-law) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
-An internship posted in several towns is one row with a link for each town.
-
-**59 open postings from 14 employers on our board** (26 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Cerity Partners (4), Baird (3), Corient (3), Brighton Jones (2), EP Wealth Advisors (2), Wilmington Trust (2). 23 postings state pay.
-
 **Other lists.** Finance: [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/wealth-management-internships-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+An internship posted in several towns is one row with a link for each town.
 
 ## Summer 2027 internships (11)
 
@@ -77,6 +71,14 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 | 2027 / Americas / Wealth Management, Tax and Trust Services / Summer Analyst | Wilmington, DE | Summer 2027 | [Opens Jan 3](https://www.bellavego.com/internships/2027-summer/wealth-management?utm_source=github&utm_medium=list&utm_campaign=wealth-management-internships-2027&utm_content=wealth-management-internships-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=834553f&utm_source=github&utm_medium=list&utm_campaign=wealth-management-internships-2027&utm_content=wealth-management-internships-2027.locked-trial) |
 | Wealth Management Internship: Summer 2027 | Houston, TX | Summer 2027 | [Opens Jan 3](https://www.bellavego.com/internships/2027-summer/wealth-management?utm_source=github&utm_medium=list&utm_campaign=wealth-management-internships-2027&utm_content=wealth-management-internships-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=cb32844&utm_source=github&utm_medium=list&utm_campaign=wealth-management-internships-2027&utm_content=wealth-management-internships-2027.locked-trial) |
 | 2027 Registered Client Service Associate | Tampa, Gilbert | Class of 2027 | [Opens Jan 3](https://www.bellavego.com/internships/2027-full-time/wealth-management?utm_source=github&utm_medium=list&utm_campaign=wealth-management-internships-2027&utm_content=wealth-management-internships-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=3171466&utm_source=github&utm_medium=list&utm_campaign=wealth-management-internships-2027&utm_content=wealth-management-internships-2027.locked-trial) |
+
+## This list in numbers
+
+**59 open postings from 14 employers on our board** (26 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Cerity Partners (4), Baird (3), Corient (3), Brighton Jones (2), EP Wealth Advisors (2), Wilmington Trust (2). 23 postings state pay.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/wealth-management-internships-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
